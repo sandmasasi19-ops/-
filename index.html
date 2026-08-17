@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>商品管理アプリ簡易版 開発企画書</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    :root {
+      --bg: #f5f7fb;
+      --card-bg: #ffffff;
+      --accent: #3f72af;
+      --text-main: #222;
+      --text-sub: #555;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text-main);
+      line-height: 1.7;
+    }
+    header {
+      padding: 24px 16px 8px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0 0 8px;
+      font-size: 1.6rem;
+      color: var(--accent);
+    }
+    header p {
+      margin: 0;
+      color: var(--text-sub);
+      font-size: 0.95rem;
+    }
+    main {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 8px 16px 32px;
+    }
+    .card {
+      background: var(--card-bg);
+      border-radius: 12px;
+      padding: 18px 20px;
+      margin-bottom: 16px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.04);
+    }
+    .card h2 {
+      margin-top: 0;
+      margin-bottom: 10px;
+      font-size: 1.1rem;
+      color: var(--accent);
+      border-left: 4px solid var(--accent);
+      padding-left: 8px;
+    }
+    .card p {
+      margin: 4px 0 8px;
+    }
+    .card ul {
+      margin: 4px 0 8px 18px;
+      padding: 0;
+    }
+    .card li {
+      margin-bottom: 4px;
+    }
+    .small {
+      font-size: 0.9rem;
+      color: var(--text-sub);
+    }
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.4rem;
+      }
+      .card {
+        padding: 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>商品管理アプリ簡易版 開発企画書</h1>
+  <p class="small">バイト先の既存端末を参考にした、試作アプリの企画書</p>
+</header>
+
+<main>
+
+  <section class="card">
+    <h2>1. 目的</h2>
+    <p>
+      複雑な既存の商品管理端末の操作を簡略化し、<br>
+      誰でも直感的に使えるスマホ向け商品管理アプリの試作を行うことが目的
+    </p>
+  </section>
+
+  <section class="card">
+    <h2>2. 背景・課題</h2>
+    <ul>
+      <li>現在の管理端末は操作手順が多く、慣れていないスタッフには扱いづらい。</li>
+      <li>画面構成が複雑で、必要な情報を探すのに時間がかかる。</li>
+      <li>誤操作が起きやすく、商品登録・在庫確認に余計な手間が発生している。</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>3. 企画内容</h2>
+    <p>スマホで動作する簡易版の商品管理アプリを個人開発として試作する。</p>
+    <p>主な機能は以下の通りとする。</p>
+    <ul>
+      <li>商品検索（キーワード検索、バーコード読み取りも動かせなくても付けるだけつけとく）</li>
+      <li>在庫数の確認</li>
+      <li>商品情報の閲覧（商品名・価格・カテゴリ・棚番号など）</li>
+      <li>在庫の増減登録（簡易な更新機能）</li>
+      <li>よく扱う商品の「お気に入り」登録機能</li>
+    </ul>
+    <p>
+      画面構成は「1画面1機能」を基本とし、<br>
+      操作に迷わないシンプルなUIを目指す。
+    </p>
+  </section>
+
+  <section class="card">
+    <h2>4. 期待される効果</h2>
+    <ul>
+      <li>商品検索・在庫確認にかかる時間の短縮。</li>
+      <li>新人スタッフでも直感的に操作できるため、教育時間の短縮が期待できる。</li>
+      <li>誤操作の減少により、商品管理の精度向上が見込まれる。</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>5. 開発手順</h2>
+    <ul>
+      <li>1：画面構成の検討</li>
+      <li>2：商品検索・一覧表示機能の実装</li>
+      <li>3：商品詳細・在庫確認・更新機能の実装</li>
+      <li>4：お気に入り機能・簡易設定画面の追加</li>
+      <li>5：テスト・微調整・デザイン調整</li>
+      <li>6：追加しても良さそうな機能盛り込み</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>6. 開発体制・使用技術</h2>
+    <p>
+      開発者：千道 もしかしたら友人呼ぶかも<br>
+    </p>
+    <p>
+      使用技術（想定）：Flask / SQLite / HTML / CSS / JavaScript<br>
+      ※スマホブラウザでの利用を前提としたWebアプリとして試作。
+    </p>
+  </section>
+
+</main>
+
+</body>
+</html>
